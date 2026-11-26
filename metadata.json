@@ -1,0 +1,8 @@
+{
+  "name": "Guido Cafe",
+  "description": "Aplikasi laporan harian, kasir, stok, order online, dan catatan bon untuk Guido Cafe Bandung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
